@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Tienda Gamer Accesible</title>
+<style>/* Estilos generales */
+body{
+font-family: Arial, Helvetica, sans-serif;
+margin:0;
+background:#f4f4f4;
+color:#222;
+line-height:1.6;
+}
+
+/* Encabezado */
+header{
+background:#1a1a1a;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+/* Navegación */
+nav{
+background:#333;
+padding:12px;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+justify-content:center;
+gap:25px;
+margin:0;
+padding:0;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+text-decoration:underline;
+}
+
+/* Contenido principal */
+main{
+max-width:900px;
+margin:auto;
+padding:25px;
+}
+
+/* Secciones */
+section{
+margin-bottom:40px;
+}
+
+/* Artículos de juegos */
+article{
+background:white;
+padding:15px;
+border-radius:6px;
+margin-bottom:20px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Imágenes */
+img{
+width:100%;
+max-width:300px;
+display:block;
+margin-top:10px;
+border-radius:5px;
+}
+
+/* Formulario */
+form{
+background:white;
+padding:20px;
+border-radius:6px;
+max-width:450px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+label{
+display:block;
+margin-top:10px;
+font-weight:bold;
+}
+
+input, textarea{
+width:100%;
+padding:8px;
+margin-top:5px;
+border:1px solid #ccc;
+border-radius:4px;
+font-size:14px;
+}
+
+button{
+margin-top:15px;
+padding:10px;
+background:#1a1a1a;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+font-size:15px;
+}
+
+button:hover{
+background:#444;
+}
+
+/* Footer */
+footer{
+background:#1a1a1a;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+/* Accesibilidad para navegación con teclado */
+:focus{
+outline:3px solid #00aaff;
+}</style>
+</head>
+
+<body>
+
+<header>
+<h1>Tienda Gamer</h1>
+<p>Bienvenido a nuestra tienda de videojuegos inspirados en títulos como 
+<span lang="en">Dark Souls</span> y <span lang="en">Elden Ring</span>.
+</p>
+</header>
+
+<nav role="navigation" aria-label="Menú principal del sitio">
+<ul>
+<li><a href="#inicio">Inicio</a></li>
+<li><a href="#productos">Productos</a></li>
+<li><a href="#contacto">Contacto</a></li>
+</ul>
+</nav>
+
+<main role="main">
+
+<section id="inicio">
+<h2>Inicio</h2>
+<p>
+Este sitio demuestra el uso de <strong>accesibilidad web</strong> usando HTML semántico,
+atributos ARIA y descripciones de imágenes para usuarios que utilizan lectores de pantalla.
+</p>
+</section>
+
+<section id="productos">
+<h2>Productos Destacados</h2>
+
+<article>
+<h3>Elden Ring</h3>
+<img src="https://thecouch.world/wp-content/uploads/2022/05/EE-1024x576.jpg" alt="Guerrero explorando un mundo de fantasía oscuro en Elden Ring">
+<p>
+Un juego de rol de mundo abierto desarrollado por <span lang="en">FromSoftware</span>.
+</p>
+</article>
+
+<article>
+<h3>Dark Souls III</h3>
+<img src="https://cdn.dlcompare.com/game_tetiere/upload/gameimage/file/10229.jpeg.webp" alt="Caballero luchando contra un jefe gigante en Dark Souls 3">
+<p>
+Un desafiante RPG de acción conocido por su dificultad.
+</p>
+</article>
+
+<article>
+<h3>Sekiro</h3>
+<img src="https://cdn.dlcompare.com/game_tetiere/upload/gameimage/file/38056.jpeg.webp" alt="Samurái enfrentando enemigos en Sekiro Shadows Die Twice">
+<p>
+Juego de acción ambientado en el Japón feudal con combate basado en parry.
+</p>
+</article>
+
+</section>
+
+<section id="contacto">
+<h2>Formulario de Contacto</h2>
+
+<form aria-label="Formulario de contacto para clientes">
+
+<label for="nombre">Nombre</label>
+<input type="text" id="nombre" name="nombre">
+
+<label for="correo">Correo electrónico</label>
+<input type="email" id="correo" name="correo">
+
+<label for="mensaje">Mensaje</label>
+<textarea id="mensaje" name="mensaje"></textarea>
+
+<button type="submit" aria-label="Enviar formulario de contacto">
+Enviar mensaje
+</button>
+
+</form>
+
+</section>
+
+</main>
+
+<footer role="contentinfo" aria-label="Información del sitio">
+<p>© 2026 Tienda Gamer</p>
+<p>Proyecto de accesibilidad web para práctica académica.</p>
+</footer>
+
+</body>
+
+</html>
